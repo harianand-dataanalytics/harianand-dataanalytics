@@ -1,52 +1,60 @@
-# Hari Anand | Financial Modelling & Business Analysis
+# Hari Anand | Financial Modelling & Analysis
 
-Accounting & Finance student building practical Excel-based financial models and business reporting solutions.
+Accounting & Finance student at Sukkur IBA University, developing practical Excel-based financial models to support business planning and financial decision-making.
 
-I am developing skills in financial modelling, budgeting, forecasting, financial statement analysis and business valuation. This portfolio documents practical projects using sample data.
+My focus is on building reliable, transparent models with clearly stated assumptions, formula-driven calculations and useful business insights.
 
-## Focus Areas
+## Financial Modelling Focus
 
 - Business budgeting and forecasting
-- Cash flow forecasting
+- Cash flow forecasting and liquidity planning
+- Budget-versus-actual analysis
 - Financial statement analysis
-- Three-statement financial modelling
+- Integrated three-statement modelling
 - Startup financial projections
 - DCF valuation and sensitivity analysis
-- Excel-based financial reporting
 
-## Tools
+## Selected Work
 
-- Microsoft Excel
-- Financial modelling and spreadsheet analysis
-- Power Query and Power BI (developing)
-- Accounting and financial statement analysis
+These repositories represent related work and learning projects. Their scope and completion status are described in each repository.
 
-## Portfolio
-
-**[Financial Modelling Portfolio](./financial-modelling-portfolio/README.md)**
-
-Planned project areas:
-1. Business Budgeting & Forecasting
-2. Cash Flow Forecasting
-3. Three-Statement Financial Model
-4. DCF Valuation
-5. Startup Financial Projections
-
-Related existing projects:
 - [Financial Statements Suite](https://github.com/harianand-dataanalytics/Financial-Statements-Suite)
 - [Sales Forecasting Engine](https://github.com/harianand-dataanalytics/Sales-Forecasting-Engine)
 - [Automate Budget Tracker](https://github.com/harianand-dataanalytics/Automate-Budget-Tracker)
 - [Automate P&L Tracker](https://github.com/harianand-dataanalytics/Automate-PL-Trackor)
 
-## Services I Am Building Toward
+## Financial Modelling Portfolio
 
-- Excel budgeting and forecasting
-- 12-month cash flow forecasts
+**[Explore the Financial Modelling Portfolio](./financial-modelling-portfolio/README.md)**
+
+The portfolio is organised around five practical project areas:
+
+1. Business Budgeting & Forecasting
+2. 12-Month Cash Flow Forecast
+3. Integrated Three-Statement Model
+4. DCF Business Valuation
+5. Startup Financial Projections
+
+Project outlines are available now. Completed workbooks, screenshots and explanations will be added as each model is built and checked.
+
+## Tools & Skills
+
+- Microsoft Excel
+- Financial statement analysis
+- Forecasting and financial modelling
+- Power Query and Power BI (developing)
+
+## Services I Am Working Toward
+
+- Excel budgeting and forecasting models
+- Cash flow forecasts
 - Budget-versus-actual reporting
 - Financial projections for small businesses and startups
 - Financial statement modelling
-- DCF valuation models (after completing and validating the relevant portfolio work)
+- DCF valuation models as my valuation modelling skills develop
 
-For project discussions, connect with me on [LinkedIn](https://www.linkedin.com/in/harianand-dataanalyst/).
+For professional connections, find me on [LinkedIn](https://www.linkedin.com/in/harianand-dataanalyst/).
 
-*All portfolio examples should use fictional or public information. Project status and capabilities will be updated as work is completed.*
+---
+
+*Portfolio examples use fictional or public information. I describe project status and capabilities accurately and update this profile as work is completed.*
